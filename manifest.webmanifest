@@ -1,0 +1,19 @@
+{
+  "name": "Minha TV",
+  "short_name": "Minha TV",
+  "description": "Launcher de entretenimento para TV.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#08111f",
+  "theme_color": "#08111f",
+  "icons": [
+    {
+      "src": "Main.png",
+      "sizes": "1600x1600",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

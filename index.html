@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08111f" />
+    <meta name="description" content="Minha TV - seu launcher de entretenimento para smart TVs e Android TV." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="Main.png" />
+    <link rel="apple-touch-icon" href="Main.png" />
+    <title>Minha TV</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Minha TV - início">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48">
+              <rect x="7" y="10" width="34" height="26" rx="7"></rect>
+              <path d="M20 16l10 7-10 7z"></path>
+              <path d="M18 41h12"></path>
+            </svg>
+          </span>
+          <span>Minha TV</span>
+        </a>
+
+        <nav class="tabs" aria-label="Categorias">
+          <button class="tab active" type="button" data-category="for-you">Para você</button>
+          <button class="tab" type="button" data-category="movies">Filmes</button>
+          <button class="tab" type="button" data-category="series">Séries</button>
+          <button class="tab" type="button" data-category="live">Ao vivo</button>
+        </nav>
+
+        <button class="profile" type="button" aria-label="Abrir perfil">
+          <span>JM</span>
+        </button>
+        <button class="install-button" id="install-button" type="button" hidden>Instalar app</button>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-backdrop"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Continuar assistindo</p>
+          <h1 id="hero-title">Horizonte</h1>
+          <p class="hero-meta"><span class="match">98% relevante</span><span>2025</span><span>16</span><span>8 episódios</span></p>
+          <p class="hero-description">Uma descoberta que pode mudar o futuro leva uma equipe improvável aos limites do mundo conhecido.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" id="play-button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+              Continuar
+            </button>
+            <button class="button button-secondary" type="button" id="info-button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6M12 7.5v.5"></path></svg>
+              Detalhes
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" aria-label="Catálogo">
+        <div class="section-heading">
+          <h2 id="section-title">Recomendados para você</h2>
+          <div class="arrow-controls" aria-label="Controles da lista">
+            <button type="button" id="prev" aria-label="Anterior">‹</button>
+            <button type="button" id="next" aria-label="Próximo">›</button>
+          </div>
+        </div>
+
+        <div class="carousel" id="carousel" tabindex="0">
+          <article class="card featured" data-category="movies" tabindex="0">
+            <div class="poster poster-one">
+              <span class="card-badge">Novo</span>
+              <div class="poster-orb"></div>
+              <div class="poster-content"><span>ORBITAL</span><small>Além do limite</small></div>
+            </div>
+            <h3>Orbital</h3>
+            <p>Ficção científica</p>
+          </article>
+          <article class="card" data-category="series" tabindex="0">
+            <div class="poster poster-two">
+              <div class="poster-content"><span>MARCHA</span><small>Contra o tempo</small></div>
+            </div>
+            <h3>Marcha Final</h3>
+            <p>Suspense</p>
+          </article>
+          <article class="card" data-category="movies" tabindex="0">
+            <div class="poster poster-three">
+              <div class="poster-content"><span>ROUTE 66</span><small>A estrada chama</small></div>
+            </div>
+            <h3>Rota Livre</h3>
+            <p>Drama</p>
+          </article>
+          <article class="card" data-category="live" tabindex="0">
+            <div class="poster poster-four">
+              <span class="live-badge">AO VIVO</span>
+              <div class="poster-content"><span>FUTEBOL</span><small>Grande final</small></div>
+            </div>
+            <h3>Grande Final</h3>
+            <p>Esportes</p>
+          </article>
+          <article class="card" data-category="series" tabindex="0">
+            <div class="poster poster-five">
+              <div class="poster-content"><span>SOMBRAS</span><small>Ninguém está seguro</small></div>
+            </div>
+            <h3>Cidade das Sombras</h3>
+            <p>Crime</p>
+          </article>
+          <article class="card" data-category="movies" tabindex="0">
+            <div class="poster poster-six">
+              <div class="poster-content"><span>SUBMUNDO</span><small>Volume 1</small></div>
+            </div>
+            <h3>Submundo</h3>
+            <p>Ação</p>
+          </article>
+        </div>
+
+        <div class="quick-start" aria-label="Aplicativos">
+          <button class="quick-item" type="button" data-app="Filmes">
+            <span class="quick-icon icon-orange">▶</span>
+            <span>Filmes</span>
+          </button>
+          <button class="quick-item" type="button" data-app="Séries">
+            <span class="quick-icon icon-blue">TV</span>
+            <span>Séries</span>
+          </button>
+          <button class="quick-item" type="button" data-app="Esportes">
+            <span class="quick-icon icon-green">◉</span>
+            <span>Esportes</span>
+          </button>
+          <button class="quick-item" type="button" data-app="Música">
+            <span class="quick-icon icon-purple">♫</span>
+            <span>Música</span>
+          </button>
+          <button class="quick-item" type="button" data-app="Favoritos">
+            <span class="quick-icon icon-red">♥</span>
+            <span>Favoritos</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
